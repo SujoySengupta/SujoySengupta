@@ -1,4 +1,4 @@
-# Hi there, I'm Sujoy Sengupta 👋
+# Namaste, I'm Sujoy Sengupta 👋
 
 ### 🚀 Polyglot Backend Engineer | Java & Python AI Integrations
 
